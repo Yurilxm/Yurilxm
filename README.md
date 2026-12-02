@@ -8,6 +8,7 @@
  </picture>
 </p>
 <br/>
+
 ## Sobre mim
 
 Sou desenvolvedor full stack na **InterTV**, afiliada da Globo no interior do Rio. Trabalho de ponta a ponta: interfaces em React e TypeScript, APIs em Python e Django, microsserviços em FastAPI e a infraestrutura que mantém tudo de pé.
@@ -24,6 +25,7 @@ gosto     testes E2E · automação · IA local · arquitetura
 ```
 
 ## Tecnologias
+
 <table align="center">
  <tr>
   <td align="right" width="130">
@@ -276,7 +278,7 @@ gosto     testes E2E · automação · IA local · arquitetura
    </sub>
   </td>
   <td align="center">
-   <img alt="Pytest" src="https://skillicons.dev/icons?i=pytest" width="44"/>
+   <img alt="Pytest" src="https://cdn.simpleicons.org/pytest/0A9EDC" width="44"/>
    <br/>
    <sub>
     Pytest
@@ -429,9 +431,11 @@ gosto     testes E2E · automação · IA local · arquitetura
  <img src="https://img.shields.io/badge/Scrum-2A0A0E?style=flat-square"/>
  <img src="https://img.shields.io/badge/Kanban-2A0A0E?style=flat-square"/>
 </p>
+
 ## Projetos
 
 ### Na InterTV (Empresa)
+
 <table>
  <tr>
   <td colspan="2" valign="top">
@@ -537,7 +541,9 @@ gosto     testes E2E · automação · IA local · arquitetura
   </td>
  </tr>
 </table>
+
 ### Por conta própria (Pessoal)
+
 <table>
  <tr>
   <td valign="top" width="50%">
@@ -615,7 +621,9 @@ gosto     testes E2E · automação · IA local · arquitetura
   </td>
  </tr>
 </table>
+
 ### No GitHub
+
 <p align="center">
  <img alt="Estatísticas" height="170" src="./profile/stats.svg"/>
  <img alt="Linguagens" height="170" src="./profile/top-langs.svg"/>
@@ -632,7 +640,9 @@ gosto     testes E2E · automação · IA local · arquitetura
   <img alt="Snake de contribuições" src="https://raw.githubusercontent.com/YuriLXM/YuriLXM/output/snake-light.svg"/>
  </picture>
 </p>
+
 ### Onde me encontrar
+
 <p align="center">
  <a href="https://www.linkedin.com/in/yurixavier14/">
   <img src="https://img.shields.io/badge/LinkedIn-yurixavier14-800E13?style=for-the-badge&amp;logo=linkedin&amp;logoColor=F3E4DF&amp;labelColor=2A0A0E"/>
